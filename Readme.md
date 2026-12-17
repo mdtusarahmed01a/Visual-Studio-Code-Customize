@@ -29,7 +29,7 @@ I've tweaked its appearance, added and modified features, installed extensions, 
   "editor.minimap.showSlider": "always",
   "editor.scrollBeyondLastLine": false,
   "editor.linkedEditing": true,
-  "editor.hover.enabled": true,
+  "editor.hover.enabled": "on",
 
   // ==========================================
   // INTELLISENSE - AUTO CODE SUGGESTIONS
@@ -38,7 +38,7 @@ I've tweaked its appearance, added and modified features, installed extensions, 
   "editor.quickSuggestions": {
     "other": "on",
     "comments": "off",
-    "strings": "on"
+    "strings": "on",
   },
   "editor.suggestOnTriggerCharacters": true,
   "editor.acceptSuggestionOnEnter": "on",
@@ -64,7 +64,7 @@ I've tweaked its appearance, added and modified features, installed extensions, 
   // ==========================================
 
   "files.autoSave": "afterDelay",
-  "files.autoSaveDelay": 1000,
+  "files.autoSaveDelay": 100,
   "files.trimTrailingWhitespace": true,
   "files.insertFinalNewline": true,
   "files.trimFinalNewlines": true,
@@ -92,31 +92,31 @@ I've tweaked its appearance, added and modified features, installed extensions, 
   // ==========================================
 
   "[html]": {
-    "editor.defaultFormatter": "vscode.html-language-features"
+    "editor.defaultFormatter": "vscode.html-language-features",
   },
 
   "[javascript]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
 
   "[javascriptreact]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
 
   "[typescript]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
 
   "[typescriptreact]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
 
   "[css]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
 
   "[scss]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
 
   // ==========================================
@@ -125,7 +125,7 @@ I've tweaked its appearance, added and modified features, installed extensions, 
 
   "emmet.includeLanguages": {
     "javascript": "javascriptreact",
-    "typescript": "typescriptreact"
+    "typescript": "typescriptreact",
   },
   "emmet.triggerExpansionOnTab": true,
   "emmet.showAbbreviationSuggestions": true,
@@ -236,8 +236,8 @@ I've tweaked its appearance, added and modified features, installed extensions, 
       // Scrollbar
       "scrollbarSlider.background": "#706FD344",
       "scrollbarSlider.hoverBackground": "#706FD388",
-      "scrollbarSlider.activeBackground": "#A29BFE88"
-    }
+      "scrollbarSlider.activeBackground": "#A29BFE88",
+    },
   },
 
   // ==========================================
@@ -245,14 +245,14 @@ I've tweaked its appearance, added and modified features, installed extensions, 
   // ==========================================
 
   "editor.tokenColorCustomizations": {
-    "comments": "#95AFC0"
+    "comments": "#95AFC0",
   },
 
   // ==========================================
   // LIVE SERVER
   // ==========================================
 
-  "liveServer.settings.CustomBrowser": "chrome:PrivateMode",
+  "liveServer.settings.CustomBrowser": "chrome",
   "liveServer.settings.donotShowInfoMsg": true,
   "liveServer.settings.donotVerifyTags": true,
 
@@ -264,8 +264,8 @@ I've tweaked its appearance, added and modified features, installed extensions, 
     {
       "format": "compressed",
       "extensionName": ".min.css",
-      "savePath": "/css"
-    }
+      "savePath": "/css",
+    },
   ],
   "liveSassCompile.settings.generateMap": false,
 
@@ -294,7 +294,32 @@ I've tweaked its appearance, added and modified features, installed extensions, 
   "diffEditor.wordWrap": "on",
   "explorer.confirmDelete": false,
   "explorer.confirmDragAndDrop": false,
-  "security.workspace.trust.untrustedFiles": "prompt"
+
+// ==========================================
+// WORKSPACE TRUST - DISABLE RESTRICTED MODE
+// ==========================================
+
+"security.workspace.trust.enabled": false,
+"security.workspace.trust.untrustedFiles": "open",
+
+  "liveServer.settings.wait": 50,
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+
+  // ==========================================
+  // WINDOW & STARTUP SETTINGS
+  // ==========================================
+
+  // Always open a fresh empty window on startup
+  "window.restoreWindows": "none",
+
+  // Open folders in a new VS Code window
+  "window.openFoldersInNewWindow": "on",
+
+  // Open individual files in the current window
+  "window.openFilesInNewWindow": "off",
+
+  // Don't show Welcome page
+  "workbench.startupEditor": "none",
 }
 
 
